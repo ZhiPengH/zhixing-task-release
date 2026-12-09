@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "cindy": {
-    "version": "1.0.2",
-    "notes": "相较 0.9.9：① 清单与冒险日志里的网页链接点击改为打开网站——Cindy 版弹出 Cindy 确认框显示完整地址后用系统浏览器打开，WorkBuddy 版新标签页打开，Mac 版直接用 Chrome 打开（打不开退回系统默认浏览器）；② Mac 版点击 obsidian:// 链接直接在 Obsidian 打开对应笔记；Cindy 与 WorkBuddy 版的 obsidian:// 链接保持点击复制；③ 页头新增「记今天」：写一句话追加到 Obsidian 当天日记（YYYY-MM-DD.md，没有就新建）。Cindy 版第一次会请你选择日记文件夹，新增权限：选择文件夹、读写你选中的文件夹（只用于写日记）；Mac 版通过 Obsidian 的 Advanced URI 插件写入；WorkBuddy 版改为打开今天的心情记录框。",
-    "updatedAt": "2026-12-08T13:16:06+08:00"
+    "version": "1.0.3",
+    "notes": "相较 1.0.2：首页年度时间进度条新增进入视口时的 1.7s ease-out 同步滚动动效（百分比数字与进度条色块同步从 0% 增长到当前真实进度，仅播放一次，支持等宽数字防抖动、读屏无障碍与系统减少动态效果设置），并调小进度条内文字字号。",
+    "updatedAt": "2026-12-09T16:32:49+08:00"
   },
   "workbuddy": {
     "version": "1.0.2",
